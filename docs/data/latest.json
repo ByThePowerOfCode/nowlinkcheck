@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-10-01T12:15:14Z",
+  "last_checked": "2026-11-01T12:31:18Z",
   "summary": {
     "total": 29,
     "knowledge_article_view_count": 29,
@@ -42,7 +42,8 @@
       "found_in": [
         "markdown/delta-xanadu-australia/australia-xanadu-digitalenduserexperience-release-notes.md",
         "markdown/delta-yokohama-australia/australia-yokohama-digitalenduserexperience-release-notes.md",
-        "markdown/delta-zurich-australia/australia-zurich-digitalenduserexperience-release-notes.md"
+        "markdown/delta-zurich-australia/australia-zurich-digitalenduserexperience-release-notes.md",
+        "markdown/release-notes/upgrade-and-migration-tasks.md"
       ]
     },
     {
@@ -78,6 +79,7 @@
       "status_code": 200,
       "category": "knowledge_article_view",
       "found_in": [
+        "markdown/delta-xanadu-australia/australia-xanadu-digitalenduserexperience-release-notes.md",
         "markdown/delta-yokohama-australia/australia-yokohama-digitalenduserexperience-release-notes.md"
       ]
     },
@@ -98,7 +100,8 @@
       "found_in": [
         "markdown/delta-xanadu-australia/australia-xanadu-digitalenduserexperience-release-notes.md",
         "markdown/delta-yokohama-australia/australia-yokohama-digitalenduserexperience-release-notes.md",
-        "markdown/delta-zurich-australia/australia-zurich-digitalenduserexperience-release-notes.md"
+        "markdown/delta-zurich-australia/australia-zurich-digitalenduserexperience-release-notes.md",
+        "markdown/release-notes/upgrade-and-migration-tasks.md"
       ]
     },
     {
@@ -181,7 +184,8 @@
         "markdown/delta-zurich-australia/australia-zurich-unifiedsecurityexposuremanagement-release-notes.md",
         "markdown/delta-zurich-australia/australia-zurich-unifiedsecurityexposuremanagementusem-release-notes.md",
         "markdown/release-notes/rn-summary-upgrade-info.md",
-        "markdown/release-notes/secops-sem-rn.md"
+        "markdown/release-notes/secops-sem-rn.md",
+        "markdown/release-notes/upgrade-and-migration-tasks.md"
       ]
     },
     {
